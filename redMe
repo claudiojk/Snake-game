@@ -1,0 +1,39 @@
+# 🐍 Snake Game em JavaScript
+
+Este projeto é uma recriação do clássico jogo da **cobrinha**, desenvolvido com HTML5 Canvas, CSS e JavaScript puro. O objetivo é controlar a cobra para comer o alimento, crescer e acumular pontos — mas cuidado com as colisões!
+
+## 🎮 Como Jogar
+
+- Use as **setas do teclado** para controlar a direção da cobra:
+  - ↑ Cima
+  - ↓ Baixo
+  - ← Esquerda
+  - → Direita
+- Clique em **Jogar novamente** após a derrota para reiniciar a partida.
+
+## ✨ Funcionalidades
+
+- ✅ Interface visual com grid dinâmico no canvas
+- 🍖 Alimentos com **cores aleatórias**
+- 🔊 Efeitos sonoros ao comer alimento
+- 🧠 Lógica de colisão com parede e corpo da cobra
+- 🕹️ Reinício rápido após o game over
+- 🧾 Atualização de pontuação em tempo real
+
+## 🧩 Estrutura do Código
+
+- `canvas`: Área de jogo renderizada com contexto 2D
+- `score` / `finalScore`: Elementos da interface que exibem a pontuação
+- `food`: Objeto contendo posição e cor aleatória do alimento
+- `snake`: Array de posições que representa a cobra
+- `direction`: Direção atual da movimentação
+- `gameLoop()`: Função principal que atualiza o jogo a cada 300ms
+- `checkCollision()`: Verifica colisões com a parede ou com o próprio corpo
+- `chackEat()`: (pequeno erro de digitação no nome da função) Verifica se a cobra comeu o alimento e atualiza o jogo
+
+## 🛠️ Requisitos
+
+- Um navegador moderno com suporte a ES6+
+- Pasta `assets/` contendo `audio.mp3` para o som do jogo
+
+## 📂 Arquivos
